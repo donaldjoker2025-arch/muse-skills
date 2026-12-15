@@ -1,0 +1,10 @@
+# backups and local metadata never ship
+*.bak-*
+*.bak
+skill.yaml
+.write-lock
+.DS_Store
+__pycache__/
+*.pyc
+.env
+*.env

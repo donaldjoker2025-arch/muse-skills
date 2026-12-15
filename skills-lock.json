@@ -1,0 +1,230 @@
+{
+  "version": 1,
+  "generated": "2026-12-15",
+  "skills": [
+    {
+      "name": "active-learning",
+      "path": "skills/active-learning/SKILL.md",
+      "sha256": "cc82c4c1b84d4567c7b92e2488503802cf0b8d8d88c332d7740f027296d2ad51",
+      "files": [
+        "skills/active-learning/SKILL.md"
+      ],
+      "source": "自研（MIT）；通用触发/评分/归因方法，本地路径与内部引用已改写"
+    },
+    {
+      "name": "build-wiring-readback-audit",
+      "path": "skills/build-wiring-readback-audit/SKILL.md",
+      "sha256": "212edc36b5076657031f73ba3f8cf21dc856c8d82c4d1a0ec9740a27e1257743",
+      "files": [
+        "skills/build-wiring-readback-audit/SKILL.md"
+      ],
+      "source": "受社区 skill 集合方法启发、原创重写（上游许可证未明示，不复制原文）；本地专用段已泛化"
+    },
+    {
+      "name": "coordinate-delegated-work",
+      "path": "skills/coordinate-delegated-work/SKILL.md",
+      "sha256": "d4318d5695673357ed48de4bceaf2bffe1d8980d946993f4414613b79bbc7654",
+      "files": [
+        "skills/coordinate-delegated-work/SKILL.md"
+      ],
+      "source": "自研（MIT）；内部收件箱/守望机制已泛化为通知+ack"
+    },
+    {
+      "name": "frontend-design",
+      "path": "skills/frontend-design/SKILL.md",
+      "sha256": "d147874601f79a379c8e739d71da2fadf70028e41eccc907f74f03ef339b719b",
+      "files": [
+        "skills/frontend-design/LICENSE.txt",
+        "skills/frontend-design/SKILL.md"
+      ],
+      "source": "第三方上游（Apache-2.0，LICENSE.txt 随包）；本地适配段已移除"
+    },
+    {
+      "name": "long-work-status-checkpoints",
+      "path": "skills/long-work-status-checkpoints/SKILL.md",
+      "sha256": "7d47c15e03e6492ec70d699243e6fb763173c0978f31a5e8fad016b354c3bd66",
+      "files": [
+        "skills/long-work-status-checkpoints/SKILL.md"
+      ],
+      "source": "受社区 skill 集合方法启发、原创重写（上游许可证未明示）；内部队列/看门狗细节已泛化"
+    },
+    {
+      "name": "motion-design",
+      "path": "skills/motion-design/SKILL.md",
+      "sha256": "7718ee4607acd70ccd20d120e8babf2758b7a2ab2bb5782a1818921699b45a41",
+      "files": [
+        "skills/motion-design/SKILL.md",
+        "skills/motion-design/director/choreography.md",
+        "skills/motion-design/director/context-adaptation.md",
+        "skills/motion-design/director/core-philosophy.md",
+        "skills/motion-design/director/decision-framework.md",
+        "skills/motion-design/director/disney-principles.md",
+        "skills/motion-design/director/emotion-mapping.md",
+        "skills/motion-design/director/motion-personality.md",
+        "skills/motion-design/director/narrative-structure.md",
+        "skills/motion-design/patterns/ambient-continuous.md",
+        "skills/motion-design/patterns/entrance-exit.md",
+        "skills/motion-design/patterns/multi-element.md",
+        "skills/motion-design/patterns/state-feedback.md",
+        "skills/motion-design/reference/property-selection.md",
+        "skills/motion-design/reference/quality-checklist.md",
+        "skills/motion-design/reference/timing-easing-tables.md",
+        "skills/motion-design/reference/troubleshooting.md"
+      ],
+      "source": "第三方 LottieFiles（MIT）；本地适配段已移除，director/patterns/reference 随包"
+    },
+    {
+      "name": "reverse-api-debugging",
+      "path": "skills/reverse-api-debugging/SKILL.md",
+      "sha256": "9e21bcf86396b3605ea5f64a1f09547987a5af7be2d1c1f4f0dded12f53be73b",
+      "files": [
+        "skills/reverse-api-debugging/SKILL.md"
+      ],
+      "source": "自研（MIT）；具体服务案例已泛化为判定模式"
+    },
+    {
+      "name": "routine-telemetry-silence",
+      "path": "skills/routine-telemetry-silence/SKILL.md",
+      "sha256": "d9f99d0b82e76fd20efa89dd03ff1cf5ce4a1c20d89635021538f860770e722c",
+      "files": [
+        "skills/routine-telemetry-silence/SKILL.md"
+      ],
+      "source": "自研（MIT）"
+    },
+    {
+      "name": "search-tutorial-eval",
+      "path": "skills/search-tutorial-eval/SKILL.md",
+      "sha256": "125ce344d8d9ab963a88d05712a86eb4d4b5312666d114c214a33cee0ab2398c",
+      "files": [
+        "skills/search-tutorial-eval/SKILL.md"
+      ],
+      "source": "自研（MIT）；内部日常机制与个人约束已泛化"
+    },
+    {
+      "name": "verify-summaries",
+      "path": "skills/verify-summaries/SKILL.md",
+      "sha256": "7cec08f624fbc63b554a7f2b1f46919343a8202302e0bda94ae7cf1a4e9a250b",
+      "files": [
+        "skills/verify-summaries/SKILL.md"
+      ],
+      "source": "受社区 skill 集合方法启发、原创重写（上游许可证未明示）；案例已泛化"
+    },
+    {
+      "name": "vid-assembly",
+      "path": "skills/vid-assembly/SKILL.md",
+      "sha256": "959b687c819ecb1cc651c76c7a70e6613d86ffdefc7ee4dd0252aff7edf8ac54",
+      "files": [
+        "skills/vid-assembly/SKILL.md"
+      ],
+      "source": "受社区 skill 集合方法启发、原创重写（上游许可证未明示）；角色/平台专用内容已移除"
+    },
+    {
+      "name": "video-understanding",
+      "path": "skills/video-understanding/SKILL.md",
+      "sha256": "9a65cdc7a58f2671f52b6dfbc8fc77cf4ce848d0dd1f033d3f1227ce09a5cda7",
+      "files": [
+        "skills/video-understanding/SKILL.md"
+      ],
+      "source": "自研（MIT）；私人场景、扩展 ID、内部工具路径已移除/泛化"
+    },
+    {
+      "name": "web-research",
+      "path": "skills/web-research/SKILL.md",
+      "sha256": "bf433dad19e1fd9cc90a7bea26a41c54fe6061d9eac22388fc9bf86af24d4b68",
+      "files": [
+        "skills/web-research/SKILL.md"
+      ],
+      "source": "自研改写（MIT）；方法论经评估吸收、文本原创，内部索引工具与专用示例已泛化"
+    },
+    {
+      "name": "apple-design-space",
+      "path": "skills/apple-design-space/SKILL.md",
+      "sha256": "cd0f9e37c2bcc5ffaa6ed545ea7b5a44abb7ed79bd378b4e627cc404460600aa",
+      "files": [
+        "skills/apple-design-space/SKILL.md"
+      ],
+      "source": "原则源自 naplesblue/apple-design-skill 与 axiaoge2/Apple-Hig-Designer（均 MIT），本地适配改写并署名"
+    },
+    {
+      "name": "canvas-ui-design",
+      "path": "skills/canvas-ui-design/SKILL.md",
+      "sha256": "adb5b574c6970515a624dbc4c0260f27831a017555df31fcef90e668f73f90de",
+      "files": [
+        "skills/canvas-ui-design/SKILL.md"
+      ],
+      "source": "自研（MIT）"
+    },
+    {
+      "name": "dialogue-authoring-fidelity",
+      "path": "skills/dialogue-authoring-fidelity/SKILL.md",
+      "sha256": "dfac7583e439213ec4f17b6080d06ecb98a9e2a901372508b591f3ef5531f616",
+      "files": [
+        "skills/dialogue-authoring-fidelity/SKILL.md",
+        "skills/dialogue-authoring-fidelity/scripts/check_authoring.py"
+      ],
+      "source": "自研（MIT）；专用作者格式已泛化为 dialogue-authoring v1，检查脚本同步改写（无凭据逻辑）"
+    },
+    {
+      "name": "cloud-deploy",
+      "path": "skills/cloud-deploy/SKILL.md",
+      "sha256": "e6ff0c51c6b03e8e121f4841ba1f0ad892dbc206b69ecb589c4c2196a1a36080",
+      "files": [
+        "skills/cloud-deploy/SKILL.md"
+      ],
+      "source": "自研（MIT）；内部服务/抓取器细节已移除，平台条款改为部署前复核"
+    },
+    {
+      "name": "account-registration-preflight",
+      "path": "skills/account-registration-preflight/SKILL.md",
+      "sha256": "15604132ca0a5ea694966052f2db9263b6c9d3968ade90fd41ec7d776d25fb74",
+      "files": [
+        "skills/account-registration-preflight/SKILL.md"
+      ],
+      "source": "自研（MIT）；内部协调路由已泛化"
+    },
+    {
+      "name": "operate-browser-accounts-safely",
+      "path": "skills/operate-browser-accounts-safely/SKILL.md",
+      "sha256": "2f2487ed7dea800b5c5866fbf9dc1185f52af661a24255746b719bed4a845b16",
+      "files": [
+        "skills/operate-browser-accounts-safely/SKILL.md"
+      ],
+      "source": "自研（MIT）；本地电脑通道、平台专用门与出口细节已泛化"
+    },
+    {
+      "name": "verify-space-updates-live",
+      "path": "skills/verify-space-updates-live/SKILL.md",
+      "sha256": "0b74d9bc4426e5efc5a64c0464678205f57a9a4b910444e133c82b8140fb4899",
+      "files": [
+        "skills/verify-space-updates-live/SKILL.md"
+      ],
+      "source": "自研（MIT）；专用对账表与事故金额已泛化/移除"
+    },
+    {
+      "name": "social-post-editor-readback",
+      "path": "skills/social-post-editor-readback/SKILL.md",
+      "sha256": "2612ecbd1dc8e8de4d0ff50a177c151c591acc118a12c4d31b7dcce940afc664",
+      "files": [
+        "skills/social-post-editor-readback/SKILL.md"
+      ],
+      "source": "自研（MIT）；内部发帖脚本与故事线细节已泛化为状态机与检查项"
+    },
+    {
+      "name": "character-continuity",
+      "path": "skills/character-continuity/SKILL.md",
+      "sha256": "cb3448cd98ba73603bc77747bcd554c4e51cfc28269bbe24df86ef3ca0b40e39",
+      "files": [
+        "skills/character-continuity/SKILL.md",
+        "skills/character-continuity/references/continuity-sheet.md",
+        "skills/character-continuity/references/drift.md",
+        "skills/character-continuity/references/prompt-blocks.md",
+        "skills/character-continuity/references/repair.md",
+        "skills/character-continuity/references/sources.md",
+        "skills/character-continuity/references/tool-matrix.md",
+        "skills/character-continuity/references/worked-example.md",
+        "skills/character-continuity/scripts/contact-sheet.sh"
+      ],
+      "source": "第三方 Nagacash/character-continuity-skill（CC-BY-4.0）；本地适配段已移除，references 与 contact-sheet.sh 随包"
+    }
+  ]
+}
