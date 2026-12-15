@@ -1,6 +1,6 @@
 # Agent Skills — A General-Purpose Pack
 
-[中文](README.md) | **English**
+[中文](README.md) | **English** | [日本語](README.ja.md)
 
 A set of general-purpose Agent Skills distilled from real daily use and
 sanitized for public release. They use the common `SKILL.md` format
@@ -42,7 +42,8 @@ No personal accounts, internal mechanisms, or local paths are included.
 | [character-continuity](skills/character-continuity/SKILL.md) | Character continuity bible for AI film (third-party Nagacash, CC-BY-4.0) |
 
 > Note: skill bodies are currently written in Chinese; this README is
-> bilingual. Translations of individual skills may follow.
+> available in Chinese, English, and Japanese. Translations of
+> individual skills may follow.
 
 ## Install
 

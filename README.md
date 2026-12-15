@@ -1,6 +1,6 @@
 # Agent Skills 通用包
 
-**中文** | [English](README.en.md)
+**中文** | [English](README.en.md) | [日本語](README.ja.md)
 
 一组在真实日常使用中沉淀、经脱敏改写的通用 Agent Skill，采用通行的
 `SKILL.md` 格式（YAML frontmatter：`name` + `description`，正文为给
