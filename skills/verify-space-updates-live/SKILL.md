@@ -1,6 +1,6 @@
 ---
 name: verify-space-updates-live
-description: Use when updating an existing deployed app/space/artifact: capture the live baseline, preserve user data, prove the deployed result by readback, and run a snapshot-diff regression gate on data-layer changes.
+description: Use when updating an existing deployed app/space/artifact; capture the live baseline, preserve user data, prove the deployed result by readback, and run a snapshot-diff regression gate on data-layer changes. Use when redeploying, migrating, or importing into an app people already use, when saves, settings, or records must survive an update, or when checking whether an update broke or wiped anything.
 ---
 
 
@@ -124,6 +124,17 @@ change):
   state remain unresolved.
 - Ask the user to test only the parts that need their real data, account,
   device, or judgment.
+
+## When not to use
+
+- A brand-new build with no live users or data yet; audit its wiring and
+  readbacks instead of capturing a baseline.
+- Read-only investigation of a deployed app where nothing will be changed
+  or redeployed.
+- A local prototype or sandbox copy that holds no real user state;
+  ordinary tests are enough.
+- A copy-only text fix on a surface with no persistence, settings, or sync;
+  a quick live readback of the changed text suffices.
 
 ## Alternatives for better results
 

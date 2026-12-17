@@ -1,6 +1,6 @@
 ---
 name: long-work-status-checkpoints
-description: Keep the user informed during long or delegated work with result-first, quantified status checkpoints, so work never goes silent and 'done' always means verified.
+description: Keep the user informed during long or delegated work with result-first, quantified status checkpoints, so work never goes silent and 'done' always means verified. Use when a task will run long, in the background, or through delegation, when the user asks for progress updates or whether it is done yet, or when resuming handed-off work.
 ---
 
 
@@ -113,3 +113,12 @@ as stalled; the same task before its deadline must not be.
 | Blocker & impact | not stated | blocker stated, impact/type unclear | type + impact + tried approaches; "none" when none |
 | Next step triggerable | "keep working" | action without completion condition/trigger | action + completion condition + time/event trigger |
 | Handoff recoverability | must re-read everything | summary exists, constraints/entries missing | goal, results, constraints, next entry point identifiable |
+
+## When not to use
+
+- Short tasks that finish in one pass; just deliver the result.
+- Routine background polling, probes, and watchdog checks nobody is
+  waiting on; those stay silent unless something changes.
+- A single question-and-answer exchange with no ongoing work to track.
+- Reporting a delegated task's blocker or decision route between agents;
+  that is coordination, and checkpoints only carry the user-facing state.

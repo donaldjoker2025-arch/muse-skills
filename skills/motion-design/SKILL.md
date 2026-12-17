@@ -6,7 +6,7 @@ description: >
   Use when creating animations, transitions, micro-interactions, loading states, page transitions,
   scroll-triggered effects, or any motion work. Works with CSS, Framer Motion, GSAP, Lottie, Spring,
   or any animation system.
-license: MIT
+license: MIT (see LICENSE)
 metadata:
   author: LottieFiles
   version: "1.0.0"
@@ -14,7 +14,11 @@ metadata:
 
 # Motion Design Skill
 
-> Third-party skill by LottieFiles, MIT licensed (see frontmatter). Local adaptation sections from the source copy were removed for this package; upstream text and reference folders are otherwise unchanged.
+> **Third-party work / 第三方作品**
+> - Original author / 原作者: LottieFiles
+> - License / 许可证: MIT (full terms in `LICENSE` in this folder)
+> - Included as a free bonus, not part of the paid bundle. / 免费附带，不进付费包。
+> - Local adaptation sections from the source copy were removed for this package; upstream text and reference folders are otherwise unchanged.
 
 ## When to Apply
 

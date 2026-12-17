@@ -1,10 +1,12 @@
 ---
 name: vid-assembly
-description: Assemble a short narrated video from existing footage and generated clips: rights-logged sourcing, script-first cutting, voiceover mix, render and verify. Includes reference-video-first analysis and authorization checks.
+description: "Video assembly workflow: script-first cutting, voiceover mix, render and QA checks for short narrated videos. 视频组装：用已有素材与生成片段拼装带旁白短视频，含素材授权登记、脚本先行剪辑、旁白混音、渲染验收与参考视频先行分析。"
 ---
 
 
 # Video Assembly
+
+> 中文触发：视频组装、旁白混音、渲染验收、参考视频先行分析时使用。
 
 > Method inspired by community skill collections; this text is an original
 > rewrite with local practice folded in.
@@ -141,3 +143,21 @@ downloading or building, classify the reference and record the basis:
   presence, or captions before the user sees it.
 - Show storyboard frames or a short test segment before a full render when
   the format is new.
+
+## Pre-generation prompt review gate
+
+Before generation quota is spent, the prompt passes a human/reviewer
+gate. Reviewing is cheaper than generating; this is quota discipline,
+not only quality discipline.
+
+- Review information density: every sentence should carry visible
+  picture information (subject action, camera movement, light,
+  rhythm). Delete sentences that only state a mood without giving the
+  model anything to draw.
+- Review per segment: for multi-part videos, check each segment's
+  start/end state and the joins; state jumps between segments must be
+  written into the prompt as transitions, not left for the model to
+  invent.
+- Freeze the approved prompt and use it verbatim. On a failed
+  generation, triage prompt-vs-channel first; do not casually reword
+  and re-roll, burning quota to hide a diagnosis.

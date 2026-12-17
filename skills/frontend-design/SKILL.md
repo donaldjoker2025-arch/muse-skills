@@ -6,7 +6,11 @@ license: Apache-2.0 (see LICENSE.txt)
 
 # Frontend Design
 
-> Third-party skill redistributed under Apache-2.0; full terms in `LICENSE.txt`. Local adaptation sections from the source copy were removed for this package; the upstream text below is otherwise unchanged.
+> **Third-party work / 第三方作品**
+> - Original author / 原作者: not named in the upstream copy redistributed here (see `LICENSE.txt`)
+> - License / 许可证: Apache-2.0 (full terms in `LICENSE.txt` in this folder)
+> - Included as a free bonus, not part of the paid bundle. / 免费附带，不进付费包。
+> - Local adaptation sections from the source copy were removed for this package; the upstream text below is otherwise unchanged.
 
 Approach this as the design lead at a design studio known for giving every client a distinct visual identity that is not mistaken for anyone else's. This client has already rejected proposals that felt cliché or templated, and is paying for a distinctive point of view: make deliberate, opinionated choices about palette, typography, and layout that are specific to this brief, and take aesthetic risk if justified.
 

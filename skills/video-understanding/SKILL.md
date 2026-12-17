@@ -1,6 +1,6 @@
 ---
 name: video-understanding
-description: 视频理解轻量管线：短视频多模态直读、中等视频文件 API、长视频转写+抽帧索引，按需精读片段；产出带追溯字段的简报，并区分接收与转载授权。
+description: "Lightweight video understanding pipeline: frame sampling, transcription and timestamped summaries with bounded cost. 视频理解轻量管线：短视频多模态直读、中等视频文件 API、长视频转写+抽帧索引，按需精读片段；产出带追溯字段的简报，并区分接收与转载授权。"
 ---
 
 

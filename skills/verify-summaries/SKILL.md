@@ -1,6 +1,6 @@
 ---
 name: verify-summaries
-description: Verify delegated work, research, and subagent summaries against the full source before reporting conclusions; grade each atomic claim and correct wrong relayed claims plainly.
+description: Verify delegated work, research, and subagent summaries against the full source before reporting conclusions; grade each atomic claim and correct wrong relayed claims plainly. Use when relaying a subagent, research, or delegated-work summary, when a report claims something is blocked, unavailable, free, or done, or when the user asks whether a reported conclusion is actually true.
 ---
 
 
@@ -116,3 +116,13 @@ Unresolved key counter-evidence or unlocatable evidence caps the score at 5.
 corroborated; 3–5 → inferred or unverified; 0–2 → no usable basis. Score
 never overrides the risk tier: a high-risk claim keeps deep verification
 regardless of score.
+
+## When not to use
+
+- You read the primary source yourself in this session; report it directly
+  instead of verifying your own reading as a summary.
+- Quoting what a report says, explicitly as a quote, with no claim that it
+  is established fact.
+- Opinion, brainstorming, or drafting work where there is no factual claim
+  to grade.
+- Low-stakes conversational recap the user themselves just provided.

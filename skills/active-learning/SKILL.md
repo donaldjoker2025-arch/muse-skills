@@ -1,6 +1,6 @@
 ---
 name: active-learning
-description: Lightweight active learning: use only when a task is genuinely stuck, existing skills/memory do not cover it, a method keeps failing, or the user asks to evaluate a new tool, repository, workflow, or skill. Not for routine questions.
+description: Lightweight active learning; use only when a task is genuinely stuck, existing skills/memory do not cover it, a method keeps failing, or the user asks to evaluate a new tool, repository, workflow, or skill. Use when the user says learn how to do this, evaluate or try this tool or repository, find a better way, or the same approach keeps failing. Not for routine questions.
 ---
 
 
@@ -156,3 +156,15 @@ Re-score after each reuse.
 | Failure diagnosis & switch | no failure info | failure noted, causes indistinguishable | distinguishes main causes, names next check |
 | Reusability | bound to original task | partial preconditions/keywords | inputs, conditions, limits, search terms stated |
 | Iteration record | no use/improvement record | counts not tied to outcomes | use → change → outcome traceable |
+
+## When not to use
+
+- Routine questions or tasks an existing skill, memory entry, or known
+  method already covers; just execute and record reuse.
+- A first failure with an obvious local cause (typo, wrong path, stale
+  state); fix it directly instead of opening a learning loop.
+- Pure factual lookups with a primary source at hand; search and answer,
+  no method needs to be recorded.
+- Time-critical execution where stopping to compare options costs more
+  than the task; finish with the known method and learn afterward if the
+  friction recurs.

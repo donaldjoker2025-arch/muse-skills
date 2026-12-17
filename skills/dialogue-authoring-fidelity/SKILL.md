@@ -1,6 +1,6 @@
 ---
 name: dialogue-authoring-fidelity
-description: 对话/视觉小说剧本转换与保真：逐字台词与节拍保真、flags 门设计、节点可达性检查、播放输出纪律，带可达性检查脚本与 worked examples。
+description: Convert a visual novel or dialogue script into an interactive node graph with verbatim line and beat fidelity, flags gate design, and node reachability checks; use when importing or editing a dialogue script, fixing unreachable endings or gates that never open, or checking playback output discipline. 对话/视觉小说剧本转换与保真：逐字台词与节拍保真、flags 门设计、节点可达性检查、播放输出纪律，带可达性检查脚本与 worked examples。
 ---
 
 
@@ -132,3 +132,14 @@ setFlags}]）、`ending`。导入走校验并自动备份；存档/结局/进度
    可达与视角起始。
 5. 按 verify-space-updates-live 做 live 对账（存档/结局/进度保全），
    数字附核查方式。
+
+## 6. 不适用场景（When not to use）
+
+- 原创剧本创作或续写：没有既有剧本要保真时，本技能的逐字与节拍规则
+  无从适用，按创作任务处理。
+- 用户明确要求润色、改写或缩写台词：那是改稿任务，不要用保真规则
+  拒绝或悄悄保留原文；先确认改写范围再动手。
+- 目标格式是 Ren'Py、Ink、Twine 等引擎原生格式且不转 dialogue-authoring
+  v1：保真原则可借鉴，但 `scripts/check_authoring.py` 校验不了那些格式，
+  可达性要用对应引擎的工具查。
+- 纯散文小说编辑、配音台本排版等不涉及节点图与分支门的文本工作。

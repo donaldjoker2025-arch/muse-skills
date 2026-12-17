@@ -1,6 +1,6 @@
 ---
 name: web-research
-description: 开放信息检索编排：需求按产物形态拆解、实体图谱多语种扩词、分平台路由、三轮检索、证据分级、候选入库。找作品/主题相关数字资产、现实原型地、同人/开源作品、事实核实与来源追溯时使用。
+description: "Web research orchestration: multi-source search, evidence grading, source tracing and citation discipline for reliable reports. 开放信息检索编排：需求按产物形态拆解、实体图谱多语种扩词、分平台路由、三轮检索、证据分级、候选入库。找作品/主题相关数字资产、现实原型地、同人/开源作品、事实核实与来源追溯时使用。"
 ---
 
 

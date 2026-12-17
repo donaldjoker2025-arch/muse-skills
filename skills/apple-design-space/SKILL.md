@@ -1,6 +1,6 @@
 ---
 name: apple-design-space
-description: 苹果风格网页 UI：深色统一面+发丝分隔线、玻璃只在层叠处、灰阶+受控语义色、中文排版、tabular-nums、触控与无障碍。用于页面新建/改版追求高级克制时。
+description: "Apple-style design system for web UI: typography, spacing, glass materials, dark surfaces and accessibility for polished pages. 苹果风格网页 UI：深色统一面+发丝分隔线、玻璃只在层叠处、灰阶+受控语义色、中文排版、tabular-nums、触控与无障碍。用于页面新建/改版追求高级克制时。"
 ---
 
 

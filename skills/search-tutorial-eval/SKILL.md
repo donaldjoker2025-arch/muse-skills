@@ -1,6 +1,6 @@
 ---
 name: search-tutorial-eval
-description: 搜索教程评估：动手前先联网查官方文档/教程/开源项目，评估可行性、ToS 与风控、成本收益，再决定做不做；含新工具/技能候选的登记、测试与入库流程。
+description: "Search before you build: find tutorials and official docs first, evaluate feasibility, ToS risk and cost, then implement. 搜索教程评估：动手前先联网查官方文档/教程/开源项目，评估可行性、ToS 与风控、成本收益，再决定做不做；含新工具/技能候选的登记、测试与入库流程。"
 ---
 
 

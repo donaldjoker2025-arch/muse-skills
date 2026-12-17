@@ -1,6 +1,6 @@
 ---
 name: operate-browser-accounts-safely
-description: Run recurring browser sign-ins and social account browsing on the assigned browser surface at a low pace, with write serialization and a platform state gate, stopping at verification or restriction warnings.
+description: Run recurring browser sign-ins and social account browsing on the assigned browser surface at a low pace, with write serialization and a platform state gate, stopping at verification or restriction warnings. Use when signing in to or browsing a social or web account in the browser, running a recurring account patrol or check-in routine, or an account shows a verification, restriction, or unusual-activity warning.
 ---
 
 
@@ -103,6 +103,17 @@ and a report only:
 - A recurrence within the same night reopens the same root-cause report
   instead of starting a fresh retry loop; resume from the recorded step,
   never redo a completed registration or claim.
+
+## When not to use
+
+- Public web research or reading pages that need no login; ordinary search
+  and page reading carry no account risk.
+- Work a connected API or connector already covers on the assigned account,
+  where no browser session is involved at all.
+- Creating a new account; registration routing and password ownership are
+  decided by the account-registration preflight first.
+- Composing and sending a specific post; the editor claim, packet check,
+  and readback belong to the social post editor workflow.
 
 ## Alternatives for better results
 

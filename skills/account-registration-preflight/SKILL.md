@@ -1,6 +1,6 @@
 ---
 name: account-registration-preflight
-description: Register agent-owned accounts through official agent API routes and prepare webpage registrations for user completion without unnecessary password prompts or stalls, by choosing the right mailbox, password owner, and surface before starting.
+description: Register agent-owned accounts through official agent API routes and prepare webpage registrations for user completion without unnecessary password prompts or stalls, by choosing the right mailbox, password owner, and surface before starting. Use when registering or signing up for a service, creating an agent or bot account, getting an API key that needs an account first, or a registration or verification-code flow stalls.
 ---
 
 
@@ -86,6 +86,19 @@ description: Register agent-owned accounts through official agent API routes and
   interface or confirming via the official API/session that it can actually
   be used. If it lands in a waitlist or pending state, record that state
   honestly instead of counting it as registered.
+
+## When not to use
+
+- The user is registering their own personal account and only wants
+  step-by-step guidance; walk them through it instead of applying the
+  agent-owned route rules.
+- Routine sign-in to an account that already exists with a saved session
+  and no registration, binding, or verification step involved.
+- Account recovery for a lost password or locked account; that follows the
+  service's recovery flow and the user's own credentials, not this
+  preflight.
+- The service forbids automated or agent registration outright; do not use
+  this skill to route around that ban — park it or hand it to the user.
 
 ## Alternatives for better results
 

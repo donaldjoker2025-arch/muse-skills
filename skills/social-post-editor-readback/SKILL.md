@@ -1,6 +1,6 @@
 ---
 name: social-post-editor-readback
-description: Publish social posts through a web editor safely: claim one editor, start from a verified empty state, prove text/media/mentions belong together, send once, and confirm by profile/post readback.
+description: Publish social posts through a web editor safely; claim one editor, start from a verified empty state, prove text/media/mentions belong together, send once, and confirm by profile/post readback. Use when publishing a post with text, images, video, or mentions through a web editor, when a draft or editor looks stale or mixed up, or when checking whether a post actually went through.
 ---
 
 
@@ -98,6 +98,17 @@ description: Publish social posts through a web editor safely: claim one editor,
   correct packet was, and whether a corrected post still needs to go out.
 - Report success only from the readback. Name the live link and the mention
   outcome, including a plain-handle fallback when one was used.
+
+## When not to use
+
+- Drafting or reviewing post copy only, with no publishing step; no editor
+  claim or readback is needed.
+- Reading feeds, analytics, or comments without posting anything.
+- Direct messages and private replies, which have different editors,
+  recipients, and confirmation surfaces than a public post.
+- Bulk scheduling inside a dedicated scheduling platform whose own queue
+  and confirmation UI govern the send; verify there instead of in the
+  platform editor.
 
 ## Alternatives for better results
 

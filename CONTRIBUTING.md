@@ -37,15 +37,3 @@
   具体案例只留可迁移的判定模式，不留私人细节。
 - description 写清"何时用、何时不用"，供智能体正确触发。
 - 退役 skill 标注原因后移除，README 表格与 lock 文件同步更新。
-
-## English summary
-
-This pack is synced weekly from skills verified in real tasks. Every
-sync passes a sanitization review (no emails, account names, internal
-mechanisms, local paths, or credential values; no backup or internal
-metadata files), updates `skills-lock.json` hashes, and greps the whole
-pack for sensitive terms before committing. Third-party skills keep
-their attribution and license; upstream content with unclear licensing
-is rewritten from scratch rather than copied. Retired skills are
-removed with the reason noted, and the README table and lock file are
-updated in the same commit.

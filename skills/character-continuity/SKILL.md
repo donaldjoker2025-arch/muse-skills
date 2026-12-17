@@ -7,7 +7,12 @@ version: 0.2.0
 
 # Character & Continuity Bible
 
-> By Nagacash (https://github.com/nagacash/character-continuity-skill), licensed CC-BY-4.0. Local adaptation sections from the source copy were removed for this package; upstream text, references, and script are otherwise unchanged.
+> **Third-party work / 第三方作品**
+> - Original author / 原作者: Nagacash
+> - License / 许可证: CC-BY-4.0
+> - Upstream / 上游: https://github.com/nagacash/character-continuity-skill
+> - Included as a free bonus, not part of the paid bundle. / 免费附带，不进付费包。
+> - Local adaptation sections from the source copy were removed for this package; upstream text, references, and script are otherwise unchanged.
 
 ## Two principles
 
@@ -222,3 +227,25 @@ Before any shot enters the cut:
 New to this? Read `worked-example.md` first — it shows the order of operations, which is most of the method.
 
 Claims are labelled `[PRACTITIONER]` inline where they are reported experience rather than vendor-documented or research-backed. Tool capabilities change frequently; verify any specific parameter against current vendor documentation before building on it.
+
+## Local addition: motif cooldown and causal chains (not upstream)
+
+> Added by the pack maintainers (MIT); not part of the upstream
+> CC-BY-4.0 work above.
+
+For serialized accounts/channels, continuity also means not repeating
+yourself:
+
+- Keep a motif ledger: every recurring theme/scene/gag with last-used
+  date and count. Check it before choosing a topic; motifs inside
+  their cooldown are skipped or must change angle (scene, emotion, or
+  narrative function). State the cooldown length for your cadence.
+- Choose by causal chain: the next piece grows from the previous
+  piece's consequences or unfinished business (did X, so now Y must be
+  handled), not by random draw from a motif pool. Start a new chain
+  only when the old one ends, and mark the chain head in the ledger.
+- Repetition is not keyword-deep: same scene + same emotion + same
+  ending is a repeat even with new wording. Judge the triple against
+  entries inside the cooldown.
+- Backfill the ledger on publish: record motif and chain position
+  after posting, never from memory.

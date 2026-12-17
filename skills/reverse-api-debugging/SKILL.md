@@ -1,6 +1,6 @@
 ---
 name: reverse-api-debugging
-description: 逆向接口排查：非官方/web 内部接口失效时，定位是鉴权、额度、代理、请求体校验还是上游变更。接口 502/422/401、聚合号池失效、上游版本变化时使用。
+description: "Reverse-engineering undocumented APIs: probing, auth/session diagnosis, 401/422/502 triage and account-pool failure modes. 逆向接口排查：非官方/web 内部接口失效时，定位是鉴权、额度、代理、请求体校验还是上游变更。接口 502/422/401、账号池失效、上游版本变化时使用。"
 ---
 
 

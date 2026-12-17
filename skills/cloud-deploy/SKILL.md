@@ -1,10 +1,12 @@
 ---
 name: cloud-deploy
-description: 云部署：Railway/Render/Zeabur 等平台部署轻量常驻服务，区域选择、volume 持久化、环境变量、试用额度与到期预案。新云端部署/迁移/延迟优化时使用。
+description: "Practical cloud deployment playbook for Railway, Render and Zeabur: free-tier routes, volumes and checklists (Last verified: 2026-12, verify before use). 云部署：Railway/Render/Zeabur 等平台部署轻量常驻服务，区域选择、volume 持久化、环境变量、试用额度与到期预案。新云端部署/迁移/延迟优化时使用。"
 ---
 
 
 # 云部署（轻量常驻服务）
+
+> Last verified: 2026-12
 
 平台试用条款变化很快：下文判定是方法与检查项，具体额度/绑卡要求
 部署前以平台官网当期条款为准复核。

@@ -1,6 +1,6 @@
 ---
 name: build-wiring-readback-audit
-description: Audit a built or updated app, screen, or tool for real data wiring and verified saves before calling it done: inventory every control, trace each save to its canonical store, verify by readback, not by response code.
+description: Audit a built or updated app, screen, or tool for real data wiring and verified saves before calling it done; inventory every control, trace each save to its canonical store, verify by readback, not by response code. Use when finishing or delivering an app, page, dashboard, or tool, when a button or save seems to do nothing, when values look like placeholders, or before saying a build is done.
 ---
 
 
@@ -82,3 +82,14 @@ into live data, or clear-and-reimport, to prove a path.
    save/log is a blocker.
 5. This audit covers behavior and data flow; styling stays with design
    review.
+
+## When not to use
+
+- Pure styling, layout, or copy review with no data flow or save path;
+  that belongs to design review.
+- A throwaway prototype or mockup the user explicitly wants unwired;
+  label it a mockup instead of auditing it as a product.
+- Backend-only changes with no user-facing surface; verify with tests and
+  data checks rather than a control inventory.
+- Read-only research or reporting about an existing app where nothing is
+  being built, changed, or delivered.

@@ -1,6 +1,6 @@
 ---
 name: canvas-ui-design
-description: 深色节点画布网页 UI 制作：色板/字阶/节点卡/连线/检查器/运行抽屉/状态可视化/验收清单。画布类页面改版必读。
+description: "Dark node-canvas UI patterns: node cards, edges, panels, inspector and run-state design for visual workflow editors. 深色节点画布网页 UI 制作：色板/字阶/节点卡/连线/检查器/运行抽屉/状态可视化/验收清单。画布类页面改版必读。"
 ---
 
 

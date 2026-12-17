@@ -1,6 +1,6 @@
 ---
 name: routine-telemetry-silence
-description: Keep routine background polling, probes, and watchdog results out of user-visible chat, escalating only anomalies, state changes, and decisions, once.
+description: Keep routine background polling, probes, and watchdog results out of user-visible chat, escalating only anomalies, state changes, and decisions, once. Use when handling scheduled checks, cron or watchdog reports, health probes, heartbeats, or dashboard readbacks, or when the user complains about status-message spam.
 ---
 
 
@@ -40,6 +40,17 @@ description: Keep routine background polling, probes, and watchdog results out o
   timestamp or re-running the same check does not close a warning.
 - Surface a buried anomaly promptly even when surrounding checks pass. One
   clear escalation beats a stream of routine confirmations that hides it.
+
+## When not to use
+
+- Long or delegated work the user is actively waiting on; checkpoints are
+  owed there even when nothing changed.
+- A deliverable or answer the user explicitly asked to be told about when
+  it lands.
+- A first-time setup or repair where the user needs confirmation that the
+  check itself now works; report that once, then go silent.
+- Anything time-sensitive where waiting for the next summary would cost
+  the user a deadline or a decision window.
 
 ## Alternatives for better results
 

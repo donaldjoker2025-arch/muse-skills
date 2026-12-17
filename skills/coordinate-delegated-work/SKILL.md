@@ -1,6 +1,6 @@
 ---
 name: coordinate-delegated-work
-description: Keep delegated work moving across chats and subagents by naming an owner and decision route, reporting stalls and stage results immediately, and notifying receivers instead of relying on polling.
+description: Keep delegated work moving across chats and subagents by naming an owner and decision route, reporting stalls and stage results immediately, and notifying receivers instead of relying on polling. Use when delegating to subagents, side chats, or teammates, when a delegated task stalls or goes silent, when nobody knows who owns a decision, or when setting up reporting and handoff routes.
 ---
 
 
@@ -69,6 +69,17 @@ description: Keep delegated work moving across chats and subagents by naming an 
   working from the superseded rule.
 - Deduplicate before sending: check whether the same result, blocker, or
   decision was already delivered, and merge repeats into one update.
+
+## When not to use
+
+- Solo work one agent or person completes in a single pass; there is no
+  handoff to coordinate.
+- A one-off question with an immediate answer and no owner, blocker, or
+  follow-up state.
+- The user explicitly wants to decide and be asked directly; follow their
+  route instead of inserting a coordinator.
+- Pure status reporting on long work the user is waiting on, with no
+  delegation involved; use status checkpoints instead.
 
 ## Alternatives for better results
 
